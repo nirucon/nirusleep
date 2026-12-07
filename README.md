@@ -25,7 +25,7 @@ charger just sleeps. Closing the lid does the same as the suspend key.
 `systemctl hibernate` (Void: `loginctl hibernate`) hibernates at once, and
 the desktop locks first. Void's `zzz -Z` writes to the kernel directly and
 skips elogind, so the session is not told; NIRUX installs an
-`/etc/zzz.d/suspend` hook that locks it anyway (NIRUX releases after 0.12.431).
+`/etc/zzz.d/suspend` hook that locks it anyway (NIRUX 0.13.0 and later).
 
 ## What it changes
 
